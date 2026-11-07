@@ -43,7 +43,8 @@ def home():
     return jsonify({
         "application": "Cloud Hospital",
         "message": "Hospital Appointment System is running",
-        "status": "online"
+        "status": "online",
+        "version": "1.0.1"
     })
 
 
