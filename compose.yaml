@@ -1,6 +1,6 @@
 services:
   cloud-hospital:
-    build: .
+    image: dhruvvcodee/cloud-hospital:latest
     container_name: cloud-hospital
     ports:
       - "5000:5000"
